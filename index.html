@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIDON AI | Sovereign Agentic Defense</title>
+    <meta name="description"
+        content="Self-evolving AI security for the agentic era. Kidon compresses the security OODA loop from weeks to milliseconds.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gradient-text-red {
+            background: linear-gradient(90deg, #ef4444, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        .glow-kidon {
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.2);
+        }
+
+        .glow-red {
+            box-shadow: 0 0 30px rgba(239, 68, 68, 0.15);
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(168, 85, 247, 0.05));
+        }
+
+        .timeline-line {
+            background: linear-gradient(180deg, #6366f1, #a855f7, #ec4899);
+        }
+
+        .timeline-dot {
+            background: #6366f1;
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.6);
+        }
+
+        .layer-card:hover {
+            transform: translateY(-4px);
+            transition: all 0.3s ease;
+        }
+
+        @keyframes pulse-slow {
+
+            0%,
+            100% {
+                opacity: 0.4;
+            }
+
+            50% {
+                opacity: 0.8;
+            }
+        }
+
+        .pulse-slow {
+            animation: pulse-slow 3s infinite;
+        }
+    </style>
+</head>
+
+<body class="selection:bg-indigo-500/30">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="text-2xl font-bold tracking-tighter italic">KIDON<span class="text-indigo-500">.AI</span></div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <a href="#gap" class="hover:text-white transition">The Gap</a>
+                <a href="#technology" class="hover:text-white transition">Technology</a>
+                <a href="#layers" class="hover:text-white transition">Defense Layers</a>
+                <a href="#roadmap" class="hover:text-white transition">Roadmap</a>
+            </div>
+            <a href="https://forms.gle/tHWXgyTJbWbT11Ad7" target="_blank"
+                class="bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-2 rounded-lg text-sm font-bold transition glow-kidon">
+                Request Access
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-40 pb-20 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <span
+                class="inline-block py-1 px-3 rounded-md bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-bold mb-6 tracking-widest uppercase">
+                Stealth Phase: Sovereign Autonomous Intelligence
+            </span>
+            <h1 class="text-6xl md:text-8xl font-bold mb-8 leading-tight tracking-tight">
+                The Javelin of <br> <span class="gradient-text">Agentic Defense.</span>
+            </h1>
+            <p class="text-xl text-slate-400 max-w-2xl mx-auto mb-12">
+                Unified Offensive-Defensive Intelligence for machine-speed systems. Kidon doesn't just monitor — it
+                <strong class="text-white">evolves</strong> to neutralize threats before they manifest.
+            </p>
+
+            <!-- VIDEO SECTION -->
+            <div class="max-w-4xl mx-auto glass p-2 rounded-2xl glow-kidon mb-20">
+                <div class="video-container bg-slate-900 rounded-xl">
+                    <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+                <p class="text-xs text-slate-500 mt-4 text-center">CONFIDENTIAL: Kidon Strategic Architecture
+                    Walkthrough (Draft 2026)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE GAP Section -->
+    <section id="gap" class="py-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-red-500 text-sm font-bold tracking-widest uppercase">The Problem</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    Security is <span class="gradient-text-red">Losing</span> the Arms Race
+                </h2>
+                <p class="text-lg text-slate-400 max-w-2xl mx-auto">
+                    The velocity gap between attackers and defenders has never been wider. Traditional security operates
+                    at human speed. Modern threats don't.
+                </p>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="grid md:grid-cols-4 gap-6 mb-16">
+                <div class="stat-card glass p-8 rounded-2xl text-center glow-red">
+                    <div class="text-5xl font-bold gradient-text-red mb-2">144:1</div>
+                    <div class="text-sm text-slate-400">Machine identities per human</div>
+                </div>
+                <div class="stat-card glass p-8 rounded-2xl text-center">
+                    <div class="text-5xl font-bold text-white mb-2">5.5%</div>
+                    <div class="text-sm text-slate-400">"Super NHIs" with full admin</div>
+                </div>
+                <div class="stat-card glass p-8 rounded-2xl text-center">
+                    <div class="text-5xl font-bold text-white mb-2">43%</div>
+                    <div class="text-sm text-slate-400">Secrets exposed outside code</div>
+                </div>
+                <div class="stat-card glass p-8 rounded-2xl text-center">
+                    <div class="text-5xl font-bold text-white mb-2">27%</div>
+                    <div class="text-sm text-slate-400">Breaches from stale credentials</div>
+                </div>
+            </div>
+
+            <!-- Gap Comparison -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass p-10 rounded-2xl border-l-4 border-l-red-500">
+                    <h3 class="text-2xl font-bold mb-6 text-red-400">Traditional Security</h3>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-500 mt-1">✗</span>
+                            <span><strong class="text-white">Pen tests quarterly</strong> — Attackers probe
+                                constantly</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-500 mt-1">✗</span>
+                            <span><strong class="text-white">Patch cycles in weeks</strong> — Exploits weaponized in
+                                hours</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-500 mt-1">✗</span>
+                            <span><strong class="text-white">Static permissions</strong> — Agents behave
+                                non-deterministically</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-500 mt-1">✗</span>
+                            <span><strong class="text-white">Cloud-dependent LLMs</strong> — Air-gap impossible</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="glass p-10 rounded-2xl border-l-4 border-l-indigo-500">
+                    <h3 class="text-2xl font-bold mb-6 text-indigo-400">Kidon</h3>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 mt-1">✓</span>
+                            <span><strong class="text-white">Continuous adversarial self-play</strong> — Never stops
+                                probing</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 mt-1">✓</span>
+                            <span><strong class="text-white">Millisecond OODA loops</strong> — Patches before
+                                exploitation</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 mt-1">✓</span>
+                            <span><strong class="text-white">Behavioral trust scoring</strong> — Intent-aware, not
+                                role-based</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 mt-1">✓</span>
+                            <span><strong class="text-white">BitNet local inference</strong> — True sovereign
+                                air-gap</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="py-24 bg-slate-950/30">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-indigo-500 text-sm font-bold tracking-widest uppercase">Core Technology</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    The <span class="gradient-text">KIDON</span> Stack
+                </h2>
+                <p class="text-lg text-slate-400 max-w-2xl mx-auto">
+                    Three breakthrough technologies combine to create autonomous, self-evolving security.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-10 rounded-2xl border-l-4 border-l-indigo-500 layer-card">
+                    <div class="text-4xl mb-4">🧠</div>
+                    <h3 class="text-xl font-bold mb-4">BitNet b1.58</h3>
+                    <p class="text-sm text-slate-400 mb-4">100B reasoning parameters on commodity CPUs. 82% less energy.
+                        True air-gapped sovereignty — no cloud APIs, no data exfiltration risk.</p>
+                    <div class="text-xs text-indigo-400 font-bold">LOCAL • AIR-GAPPED • SOVEREIGN</div>
+                </div>
+                <div class="glass p-10 rounded-2xl border-l-4 border-l-purple-500 layer-card">
+                    <div class="text-4xl mb-4">🌐</div>
+                    <h3 class="text-xl font-bold mb-4">JEPA Digital Twin</h3>
+                    <p class="text-sm text-slate-400 mb-4">Non-generative world model that predicts system states
+                        without hallucination. Simulates attack paths in latent space without touching production.</p>
+                    <div class="text-xs text-purple-400 font-bold">PREDICTIVE • NON-HALLUCINATING • FAST</div>
+                </div>
+                <div class="glass p-10 rounded-2xl border-l-4 border-l-pink-500 layer-card">
+                    <div class="text-4xl mb-4">⚔️</div>
+                    <h3 class="text-xl font-bold mb-4">Purple Loop (RvB)</h3>
+                    <p class="text-sm text-slate-400 mb-4">Continuous Red vs Blue adversarial self-play. MAP-Elites
+                        discovers novel attacks. Healing Hijack validates every patch against exploitation.</p>
+                    <div class="text-xs text-pink-400 font-bold">SELF-EVOLVING • VALIDATED • CONTINUOUS</div>
+                </div>
+            </div>
+
+            <!-- OODA Compression Diagram -->
+            <div class="mt-16 glass p-10 rounded-2xl">
+                <h3 class="text-2xl font-bold mb-8 text-center">OODA Loop Compression</h3>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="text-center">
+                        <div class="text-slate-500 text-sm uppercase tracking-widest mb-4">Traditional</div>
+                        <div class="text-5xl font-bold text-red-400 mb-2">2-6 Weeks</div>
+                        <div class="text-sm text-slate-400">SIEM → Analyst → Manager → Change Board</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-indigo-500 text-sm uppercase tracking-widest mb-4">Kidon</div>
+                        <div class="text-5xl font-bold gradient-text mb-2">&lt;100ms</div>
+                        <div class="text-sm text-slate-400">eBPF Sensor → JEPA → RPG → Auto-Patch</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Defense Layers Section -->
+    <section id="layers" class="py-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-purple-500 text-sm font-bold tracking-widest uppercase">Defense in Depth</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    8 Layers of <span class="gradient-text">Invincible</span> Defense
+                </h2>
+                <p class="text-lg text-slate-400 max-w-2xl mx-auto">
+                    Attackers must bypass ALL layers simultaneously. No single point of failure.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="glass p-6 rounded-xl border-t-2 border-t-slate-600 layer-card">
+                    <div class="text-xs text-slate-500 mb-2">LAYER 0</div>
+                    <h4 class="font-bold mb-2">JEPA + BitNet</h4>
+                    <p class="text-xs text-slate-400">Air-gapped world model</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-2 border-t-red-500 layer-card">
+                    <div class="text-xs text-slate-500 mb-2">LAYER 1</div>
+                    <h4 class="font-bold mb-2">Purple Loop</h4>
+                    <p class="text-xs text-slate-400">Red/Blue adversarial self-play</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-2 border-t-orange-500 layer-card">
+                    <div class="text-xs text-slate-500 mb-2">LAYER 2</div>
+                    <h4 class="font-bold mb-2">JVO Hardening</h4>
+                    <p class="text-xs text-slate-400">6 defensive modules (prompt, memory, skills)</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-2 border-t-yellow-500 layer-card">
+                    <div class="text-xs text-slate-500 mb-2">LAYER 3</div>
+                    <h4 class="font-bold mb-2">eBPF Sensor</h4>
+                    <p class="text-xs text-slate-400">Kernel-level observability (&lt;3% overhead)</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-2 border-t-green-500 layer-card">
+                    <div class="text-xs text-slate-500 mb-2">LAYER 4</div>
+                    <h4 class="font-bold mb-2">Intent Scoring (WIS)</h4>
+                    <p class="text-xs text-slate-400">Real-time behavioral risk calculation</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-2 border-t-cyan-500 layer-card">
+                    <div class="text-xs text-slate-500 mb-2">LAYER 5</div>
+                    <h4 class="font-bold mb-2">Adaptive Trust (CAT)</h4>
+                    <p class="text-xs text-slate-400">Graduated response: friction → sandbox → kill</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-2 border-t-blue-500 layer-card">
+                    <div class="text-xs text-slate-500 mb-2">LAYER 6</div>
+                    <h4 class="font-bold mb-2">Intent Intel (IOINT)</h4>
+                    <p class="text-xs text-slate-400">Collective threat network</p>
+                </div>
+                <div class="glass p-6 rounded-xl border-t-2 border-t-indigo-500 layer-card">
+                    <div class="text-xs text-slate-500 mb-2">LAYER 7</div>
+                    <h4 class="font-bold mb-2">Compliance Audit</h4>
+                    <p class="text-xs text-slate-400">EU AI Act, NIST CSF 2.0, SOC 2</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="py-24 bg-slate-950/30">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-cyan-500 text-sm font-bold tracking-widest uppercase">Development Timeline</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">
+                    <span class="gradient-text">Roadmap</span> to Sovereignty
+                </h2>
+            </div>
+
+            <!-- Timeline -->
+            <div class="relative">
+                <!-- Vertical Line -->
+                <div
+                    class="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 timeline-line rounded-full transform md:-translate-x-1/2">
+                </div>
+
+                <!-- Q2 2026 -->
+                <div class="relative flex flex-col md:flex-row items-start mb-12">
+                    <div class="md:w-1/2 md:pr-12 md:text-right mb-4 md:mb-0">
+                        <div class="glass p-6 rounded-xl inline-block">
+                            <div class="text-indigo-400 font-bold mb-2">Q2 2026</div>
+                            <h4 class="font-bold text-lg mb-2">Private Beta</h4>
+                            <p class="text-sm text-slate-400">Core Engine + Purple Loop. BitNet integration. First
+                                design partners.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute left-8 md:left-1/2 w-4 h-4 timeline-dot rounded-full transform -translate-x-1/2 mt-8">
+                    </div>
+                    <div class="md:w-1/2 md:pl-12"></div>
+                </div>
+
+                <!-- Q3 2026 -->
+                <div class="relative flex flex-col md:flex-row items-start mb-12">
+                    <div class="md:w-1/2 md:pr-12 md:text-right"></div>
+                    <div class="absolute left-8 md:left-1/2 w-4 h-4 timeline-dot rounded-full transform -translate-x-1/2 mt-8"
+                        style="background: #a855f7;"></div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <div class="glass p-6 rounded-xl inline-block">
+                            <div class="text-purple-400 font-bold mb-2">Q3 2026</div>
+                            <h4 class="font-bold text-lg mb-2">General Availability</h4>
+                            <p class="text-sm text-slate-400">Full 8-layer stack. JIT-Trust. JEPA world model. Cloud +
+                                on-prem deployment.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q4 2026 -->
+                <div class="relative flex flex-col md:flex-row items-start mb-12">
+                    <div class="md:w-1/2 md:pr-12 md:text-right mb-4 md:mb-0">
+                        <div class="glass p-6 rounded-xl inline-block">
+                            <div class="text-pink-400 font-bold mb-2">Q4 2026</div>
+                            <h4 class="font-bold text-lg mb-2">IOINT Network</h4>
+                            <p class="text-sm text-slate-400">Launch shared Intent Intelligence platform. Collective
+                                defense against zero-days.</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-8 md:left-1/2 w-4 h-4 timeline-dot rounded-full transform -translate-x-1/2 mt-8"
+                        style="background: #ec4899;"></div>
+                    <div class="md:w-1/2 md:pl-12"></div>
+                </div>
+
+                <!-- Q1 2027 -->
+                <div class="relative flex flex-col md:flex-row items-start mb-12">
+                    <div class="md:w-1/2 md:pr-12 md:text-right"></div>
+                    <div class="absolute left-8 md:left-1/2 w-4 h-4 timeline-dot rounded-full transform -translate-x-1/2 mt-8"
+                        style="background: #06b6d4;"></div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <div class="glass p-6 rounded-xl inline-block">
+                            <div class="text-cyan-400 font-bold mb-2">Q1 2027</div>
+                            <h4 class="font-bold text-lg mb-2">Air-Gapped Enterprise</h4>
+                            <p class="text-sm text-slate-400">Defense-grade deployment. FedRAMP In Process. Hardware
+                                enclave support.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Q2 2027 -->
+                <div class="relative flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/2 md:pr-12 md:text-right mb-4 md:mb-0">
+                        <div class="glass p-6 rounded-xl inline-block">
+                            <div class="text-green-400 font-bold mb-2">Q2 2027</div>
+                            <h4 class="font-bold text-lg mb-2">Autonomous SOC</h4>
+                            <p class="text-sm text-slate-400">Agentic Analysts. Human-on-loop supervision. Full autonomy
+                                for Tier-1 incidents.</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-8 md:left-1/2 w-4 h-4 timeline-dot rounded-full transform -translate-x-1/2 mt-8"
+                        style="background: #22c55e;"></div>
+                    <div class="md:w-1/2 md:pl-12"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 border-t border-white/5">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                Ready to <span class="gradient-text">Evolve</span> Your Defense?
+            </h2>
+            <p class="text-lg text-slate-400 mb-10 max-w-xl mx-auto">
+                Join the stealth program. Limited design partner slots available for Q2 2026.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://forms.gle/YOUR_GOOGLE_FORM_ID" target="_blank"
+                    class="bg-indigo-600 hover:bg-indigo-500 text-white px-8 py-4 rounded-xl text-lg font-bold transition glow-kidon">
+                    Request Design Partner Access
+                </a>
+                <a href="#technology"
+                    class="glass hover:bg-slate-800 text-white px-8 py-4 rounded-xl text-lg font-bold transition">
+                    Read Technical Deep-Dive
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-2xl font-bold tracking-tighter italic">KIDON<span class="text-indigo-500">.AI</span></div>
+            <div class="text-sm text-slate-500">© 2026 KIDON SECURITY | Sovereign Agentic Defense</div>
+            <div class="flex gap-6 text-sm text-slate-400">
+                <a href="#" class="hover:text-white transition">GitHub</a>
+                <a href="#" class="hover:text-white transition">Documentation</a>
+                <a href="mailto:contact@kidon.ai" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
